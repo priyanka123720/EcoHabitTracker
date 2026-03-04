@@ -1,0 +1,229 @@
+.community-container {
+  padding: 50px 60px;
+  background: #f4f6fb;
+  min-height: 100vh;
+}
+
+
+
+.community-header {
+  display: flex;
+  align-items: center;
+  gap: -100px;
+  margin-bottom: 25px;
+  color: #4a4a8a;
+  
+}
+
+.community-header h1 {
+  font-size: 22px;
+  font-weight: 600;
+  margin: 0;
+    color: #4a4a8a;
+     margin-left: -60px; 
+    
+  font-size: 30px;   /* adjust -3px / -5px / -8px as needed */
+
+
+}
+
+.back-btn {
+  border: 1px solid #d1d5db;
+  padding: 6px 14px;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background: #4a4a8a;
+  color: white;
+}
+
+/* FILTER TABS */
+
+.post-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.action-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  border-color: #4a4a8a;
+  color: #4a4a8a;
+}
+
+/* Active Like */
+.active-like {
+  background: #4a4a8a;
+  color: white !important;
+  border-color: #4a4a8a;
+}
+
+/* CREATE POST */
+.create-post {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 30px;
+}
+
+.create-post input {
+  flex: 1;
+  height: 46px;
+  padding: 0 16px;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.create-post button {
+  height: 46px;
+  padding: 0 26px;
+  border-radius: 10px;
+  background: #4a4a8a;
+  color: white;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: -3px;
+}
+
+.create-post button:hover {
+  background: #383872;
+}
+
+/* POST CARD */
+
+.post-card {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin-bottom: 25px;
+  border: 1px solid #eef0f4;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.04);
+}
+
+.post-top {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  background: #4a4a8a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.post-meta {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.post-content {
+  margin-bottom: 15px;
+  font-size: 15px;
+  color: #374151;
+}
+
+/* ACTIONS */
+.post-actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.action-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.action-btn:hover {
+  border-color: #4a4a8a;
+  color: #4a4a8a;
+}
+
+/* Active Like */
+.active-like {
+  background: #4a4a8a;
+  color: white !important;
+  border-color: #4a4a8a;
+}
+
+
+/* COMMENTS */
+
+.comment-section {
+  margin-top: 15px;
+}
+
+.comment-section input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  margin-bottom: 10px;
+}
+
+.comment {
+  background: #f9fafb;
+  padding: 8px;
+  border-radius: 6px;
+  font-size: 13px;
+  margin-bottom: 6px;
+}
+.filter-tabs {
+  display: flex;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  background: white;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.tab-btn:hover {
+  border-color: #4a4a8a;
+  color: #4a4a8a;
+}
+
+.active-tab {
+  background: #4a4a8a;
+  color: white !important;
+  border-color: #4a4a8a;
+}
